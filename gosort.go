@@ -1,5 +1,5 @@
 // Demirkan Aktosun 241ADB124
-// Resources used: Claude AI (conversation link below)
+// Resources used: Claude AI (https://claude.ai/share/39eec620-20c6-40c0-89ca-070b1d067d52)
 // AI (Claude): helped explain and implement the assignment functions.
 // A Tour of Go: https://go.dev/tour
 
